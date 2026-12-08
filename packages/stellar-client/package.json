@@ -6,6 +6,6 @@
   "types": "./src/index.ts",
   "dependencies": {
     "@stellar-failure/decoder": "1.0.0",
-    "@stellar/stellar-sdk": "^17.4.0"
+    "@stellar/stellar-sdk": "^17.5.0"
   }
 }
